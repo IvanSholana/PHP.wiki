@@ -62,7 +62,7 @@ Jika pada If statement kondisi yang diperiksa dapat berupa sebuah perbandingan. 
 `````
 Kondisi yang dimiliki oleh setiap case sangat sesederhana yaitu berupa char untuk bernilai true, dengan menggunakan switch case tidak didukung kondisi perbandingan. Pada program di atas case "B" dan case "C" memiliki statement yang sama dan break merupakan penanda akhir dari blok program yang harus dieksekusi ketika kondisi bernilai true, jika tidak diberikan break maka seluruh kode program di bawah kondisi bernilai true akan dieksekusi.
 
-#Ternary Operator
+# Ternary Operator
 Ternary operator adalah sebuah control flow yang mirip dengan cara kerja IF Statement namun hanya berbeda syntax saja. Ternary operator menggunakan operator `?` dan `:`. Untuk lebih jelasnya perhatikan kode program berikut : 
 ``````PHP
 <?php
