@@ -56,4 +56,4 @@ $nilai = null;
 echo "apakah null?"
 var_dump(is_null($nilai));
 ``````
-Namun, selain null menjadikannya null kita juga dapat menghapus sebuah variabel sehingga variabel tersebut tidak akan digunakan lagi dengan menggunakan fungsi `unset` dengan penulisan `unset($variabel);`. Kemudian kebalikan dari `is_null` terdapat sebuah fungsi yaitu `is_set` untuk mengecek apakah sebuah variabel tidak bernilai null dengan penulisan `is_set($variabel)`.
+Namun, selain null menjadikannya null kita juga dapat menghapus sebuah variabel sehingga variabel tersebut tidak akan digunakan lagi dengan menggunakan fungsi `unset` dengan penulisan `unset($variabel);`. Kemudian kebalikan dari `is_null` terdapat sebuah fungsi yaitu `is_set` untuk mengecek apakah sebuah variabel tidak bernilai null dengan penulisan `isset($variabel)`.
