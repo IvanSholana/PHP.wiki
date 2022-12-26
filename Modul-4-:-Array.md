@@ -87,3 +87,64 @@ Output :
 ``````
 Probolinggo
 ``````
+# Operator Array
+Ada beberapa operator array yang dapat digunakan di PHP. Berikut beberapa operator array pada pemograman PHP : 
+|Operator|Deskripsi|
+|--------|---------|
+|$array1 + $array2|Menggabungkan 2 buah array (union)|
+|$array1 == $array2|Membandingkan 2 buah array apakah memiliki value yang sama atau tidak (true jika sama)|
+|$array1 === $array2|Membandingkan 2 buah array apakah memiliki value yang sama atau tidak (posisi value juga harus sama) (true jika sama)|
+|$array1 != $array2|Membandingkan 2 buah array apakah memiliki value yang sama atau tidak (true jika tidak)|
+|$array1 <> $array2|Membandingkan 2 buah array apakah memiliki value yang sama atau tidak (true jika tidak)|
+|$array1 !== $array2|Membandingkan 2 buah array apakah memiliki value yang sama atau tidak (true jika tidak) (true jika tidak)|
+
+Contoh : 
+``````PHP
+<?php
+    <?php
+    $Identitas = array(
+        "Nama" => "Ivan Sholana",
+        "Umur" => 21,
+        "Alamat" => array("Kota" => "Probolinggo","Kecamatan" => "Dringu","Desa" => "Kedungdalem")
+    );
+
+    $Identitas2 = [
+        "Nama" => "Ivan Sholana",
+        "Umur" => 21,
+        "Alamat" => ["Kota" => "Probolinggo","Kecamatan" => "Dringu","Desa" => "Kedungdalem"],
+        "Pekerjaan" => "HEKER"
+    ];
+
+    var_dump($Identitas === $Identitas2);
+    var_dump($Identitas == $Identitas2);
+    var_dump($Identitas !== $Identitas2);
+
+    $Identitas3 = $Identitas + $Identitas2;
+    var_dump($Identitas3);
+?>
+?>
+``````
+Output : 
+``````
+bool(false)
+bool(false)
+bool(true)
+array(4) {
+  ["Nama"]=>
+  string(12) "Ivan Sholana"
+  ["Umur"]=>
+  int(21)
+  ["Alamat"]=>
+  array(3) {
+    ["Kota"]=>
+    string(11) "Probolinggo"
+    ["Kecamatan"]=>
+    string(6) "Dringu"
+    ["Desa"]=>
+    string(11) "Kedungdalem"
+  }
+  ["Pekerjaan"]=>
+  string(5) "HEKER"
+}
+``````
+Dapat dilihat pada variabel 3 terdapat key pekerjaan dari `$Identitas2` dan key-value yang sama ditumpuk sehingga penjumlahan yang  terjadi hanya pada key `Pekerjaan`.
