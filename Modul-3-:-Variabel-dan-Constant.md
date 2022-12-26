@@ -48,3 +48,13 @@ Ouput :
 10
 IVAN SHOLANA
 ``````
+
+## NULL VALUE
+Selain tipe-tipe data di atas, sebuah variabel dapat diisini dengan null value tidak ada nilainya. Untuk melakukan tersebut maka tuliskan null pada variabel yang dirujuk. Kemudian untuk melakukan pengecekan apakah sebuah variabel tersebut null atau tidak maka dapat dilakukan dengan `is_null(variabel)`.
+``````PHP
+$nilai = null;
+echo "apakah null?"
+var_dump(is_null($nilai));
+``````
+Namun, selain null menjadikannya null kita juga dapat menghapus sebuah variabel sehingga variabel tersebut tidak akan digunakan lagi dengan menggunakan fungsi `unset` dengan penulisan `unset($variabel);`. Kemudian kebalikan dari `is_null` terdapat sebuah fungsi yaitu `is_set` untuk mengecek apakah sebuah variabel tidak bernilai null dengan penulisan `is_set($variabel)`.
+
