@@ -57,7 +57,7 @@ Return value adalah nilai yang dikembalikan dari proses yang terjadi di dalam fu
 Berikut merupakan contoh kode program menggunakan return value : 
 ``````PHP
 <?php
-    function Tambah(int $angka1,int $angka2){
+    function Tambah(int $angka1,int $angka2):int{
         return $angka1 + $angka2;
     }
     
@@ -69,4 +69,4 @@ Output :
 ``````
 Hasil dari 1 + 2 adalah 3
 ``````
-Hasil dari fungsi yaitu penambahan parameter $angka1 dan $angka2 dikembalikan dan ditampung oleh variabel $hasil. Kemudian dioutputkan untuk membuktikan bahwa fungsi tersebut mengembalikan nilai.
+Hasil dari fungsi yaitu penambahan parameter $angka1 dan $angka2 dikembalikan dan ditampung oleh variabel $hasil. Kemudian dioutputkan untuk membuktikan bahwa fungsi tersebut mengembalikan nilai. untuk penulisan `:int` di sebelah parameter digunakan untuk mengatur nilai kembalian, dengan menambahkan `:int` maka kita menentukkan return value haruslah bernilai integer.
