@@ -115,3 +115,32 @@ ivan
 2      
 sholana
 ``````
+Untuk array dalam bentuk map dapat dilakukan sebagai berikut : 
+``````PHP
+<?php
+    $data = [   "Nama" => "Ivan Sholana",
+                "Kelas" => "IF-01-01",
+                "Umur" => 21,
+                "Alamat" => ["Kota" => "Probolinggo","Kecamatan" => "Dringu"]
+            ];
+    foreach($data as $key => $value){
+        if($key == "Alamat"){
+            echo "$key : \n";
+            foreach($value as $alamat => $detail){
+                echo "$alamat : $detail\n";
+            }
+        }else{
+            echo "$key \t: $value\n";
+        }
+    }
+?>
+``````
+Output : 
+``````
+Nama    : Ivan Sholana
+Kelas   : IF-01-01
+Umur    : 21
+Alamat :
+Kota : Probolinggo
+Kecamatan : Dringu
+``````
