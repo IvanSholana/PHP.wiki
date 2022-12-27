@@ -70,3 +70,66 @@ Output :
 Hasil dari 1 + 2 adalah 3
 ``````
 Hasil dari fungsi yaitu penambahan parameter $angka1 dan $angka2 dikembalikan dan ditampung oleh variabel $hasil. Kemudian dioutputkan untuk membuktikan bahwa fungsi tersebut mengembalikan nilai. untuk penulisan `:int` di sebelah parameter digunakan untuk mengatur nilai kembalian, dengan menambahkan `:int` maka kita menentukkan return value haruslah bernilai integer.
+
+# Fungsi Variabel
+Fungsi variabel adalah sebuah metode di dalam PHP yang mana kita memasukkan sebuah fungsi ke dalam sebuah variabel. Untuk lebih jelasnya perhatikan contoh berikut : 
+``````PHP
+<?php
+    function ManipulasiString(string $kalimat, string $fungsi){
+        $hasilManipulasi = $fungsi($kalimat);
+        echo "Hasil manipulasi string adalah : $hasilManipulasi\n";
+    }
+
+    $fungsiVariabel = "ManipulasiString";
+    $fungsiVariabel("ivan sholana","strtoupper");
+    $fungsiVariabel("IVAN SHOLANA", "strtolower");
+?>
+``````
+Pada kode program di atas terdapat sebuah fungsi dengan nama `ManipulasiString`, fungsi tersebut kemudian disimpan di dalam sebuah variabel dengan nama`$fungsiVariabel` sehingga dengan melakukan hal demikian kita dapat memanggil fungsi ManipulasiString melalui variabel `$fungsiVariabel`. Kemudian dengan konsep yang sama parameter string pada contoh di atas yaitu `strtoupper` dan `strtolower` dikonversi dari string kembali menjadi fungsi. Sehingga fungsi `ManipulasiString` dapat melakukan banyak manipulasi dalam satu fungsi berdasarkan parameter yang dikirimkan.
+
+# Anonymous Function
+Anonymous function merupakan fungsi yang tidak memiliki nama pada fungsinya. Terdapat beberapa bentuk dari penggunaan anonymous function yaitu disimpan ke dalam variabel dan dituliskan secara langsung sebagai sebuah argument. 
+Berikut contoh dari `Anonymous Function` : 
+``````PHP
+<?php
+    $Manipulasi = function (string $kalimat, $fungsi){ // --> anonymous function yang disimpan di dalam variabel
+        return $fungsi($kalimat);
+    };
+    
+    $kalimat2 = $Manipulasi("ivan sholana",function($kalimat){ // --> anonymous function sebagai argument value
+        return strtoupper($kalimat);
+    });
+
+    echo $kalimat2;
+?>
+``````
+# Arrow Function
+Arrow function sebenenarnya mirip dengan anonymous function namun dengan menggunakan arrow function statement yang dilakukan tidak dapat banyak sehingga arrow function hanya digunakan untuk fungsi dengan statement yang sederhana. Arrow function akan secara otomatis melakukan return value terhadap hasil dari statementnya, sehingga perlu diberikan sebuah container untuk menyimpan nilai kembaliannya. Berbeda dengan fungsi, deklarasi arrow function menggunakan `fn`.
+Contoh dari Arrow Function adalah sebagai berikut : 
+``````PHP
+<?php
+    $hasil = fn(int $angka1,int $angka2) => "Hasil dari $angka1 + $angka2 adalah ".($angka1 + $angka2);
+    echo $hasil(1,2);
+?>  
+``````
+Output : 
+``````
+Hasil dari 1 + 2 adalah 3 
+``````
+Dapat dilihat bahwa arrow function melakukan return dari statement setelah tanda `=>` dan hanya dapat dilakukan pada sebuah statement. Sehingga arrow function hanya dapat digunakan ketika statement yang dilakukan sangat sederhana.
+# Recursive Function
+Recursive function adalah fungsi yang memanggil dirinya sendiri. Perhatikan contoh berikut : 
+``````PHP
+<?php
+    function faktorial(int $a){
+        if($a > 1) return $a * faktorial($a-1); // --> memanggil dirinya sendiri
+        else return 1;
+    }
+    $hasil = faktorial(5);
+    echo $hasil;
+?>  
+``````
+Output : 
+``````
+120
+``````
